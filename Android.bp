@@ -1,0 +1,5 @@
+bootstrap_go_package {
+    name: "go-subcommands",
+    pkgPath: "github.com/google/subcommands",
+    srcs: ["subcommands.go"],
+}
